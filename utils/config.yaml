@@ -1,0 +1,18 @@
+# utils/config.yaml
+app:
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome"
+  request_timeout_sec: 15
+  rate_limit_sleep_ms: 1000        # 1 second delay between requests
+  dry_run: false                   # Set to true to test without calling APIs
+
+search:
+  provider: "serpapi"              # "serpapi" | "bing" | "google_cse" | "none"
+  max_results: 5
+  duckduckgo_enabled: true         # Fallback if API fails
+
+news:
+  provider: "none"
+  max_results: 3
+
+currency:
+  default_usd_per_inr: 0.012

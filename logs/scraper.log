@@ -1,0 +1,169 @@
+2025-12-23 16:01:27,509 [WARNING] Failed to fetch https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php: 404 Client Error: Not Found for url: https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php
+2025-12-23 16:01:52,447 [WARNING] Failed to fetch https://www.eaaa.in: 403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-23 16:25:26,386 [WARNING] Failed to fetch https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php: 404 Client Error: Not Found for url: https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php
+2025-12-23 16:25:48,503 [WARNING] Failed to fetch https://www.eaaa.in: 403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-23 16:27:39,291 [WARNING] FETCH FAIL url=https://www.eaaa.in/ err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 11:50:48,773 [INFO] SKIP non-HTML Content-Type=text/plain; charset=utf-8 url=https://trivedacapital.com/robots.txt
+2025-12-24 11:50:57,058 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://trivedacapital.com/sitemap_index.xml
+2025-12-24 11:50:59,710 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://trivedacapital.com/sitemap_index.xml
+2025-12-24 11:51:03,054 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/funds err=404 Client Error: Not Found for url: https://trivedacapital.com/funds
+2025-12-24 11:51:05,704 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/funds err=404 Client Error: Not Found for url: https://trivedacapital.com/funds
+2025-12-24 11:51:08,551 [WARNING] FETCH FAIL attempt=2 url=https://trivedacapital.com/funds err=404 Client Error: Not Found for url: https://trivedacapital.com/funds
+2025-12-24 11:51:11,501 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/press err=404 Client Error: Not Found for url: https://trivedacapital.com/press
+2025-12-24 11:51:14,384 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/press err=404 Client Error: Not Found for url: https://trivedacapital.com/press
+2025-12-24 11:51:22,452 [WARNING] FETCH FAIL attempt=2 url=https://trivedacapital.com/press err=404 Client Error: Not Found for url: https://trivedacapital.com/press
+2025-12-24 11:51:25,616 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/investments err=404 Client Error: Not Found for url: https://trivedacapital.com/investments
+2025-12-24 11:51:29,652 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/investments err=404 Client Error: Not Found for url: https://trivedacapital.com/investments
+2025-12-24 11:51:32,347 [WARNING] FETCH FAIL attempt=2 url=https://trivedacapital.com/investments err=404 Client Error: Not Found for url: https://trivedacapital.com/investments
+2025-12-24 11:51:47,500 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/fund err=404 Client Error: Not Found for url: https://trivedacapital.com/fund
+2025-12-24 11:51:50,457 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/fund err=404 Client Error: Not Found for url: https://trivedacapital.com/fund
+2025-12-24 11:51:53,311 [WARNING] FETCH FAIL attempt=2 url=https://trivedacapital.com/fund err=404 Client Error: Not Found for url: https://trivedacapital.com/fund
+2025-12-24 11:52:04,977 [WARNING] FETCH FAIL attempt=0 url=https://trivedacapital.com/people err=404 Client Error: Not Found for url: https://trivedacapital.com/people
+2025-12-24 11:52:07,731 [WARNING] FETCH FAIL attempt=1 url=https://trivedacapital.com/people err=404 Client Error: Not Found for url: https://trivedacapital.com/people
+2025-12-24 11:52:10,396 [WARNING] FETCH FAIL attempt=2 url=https://trivedacapital.com/people err=404 Client Error: Not Found for url: https://trivedacapital.com/people
+2025-12-24 11:52:31,341 [INFO] SKIP non-HTML Content-Type=text/plain url=https://asianhealthcarefund.com/robots.txt
+2025-12-24 11:52:36,247 [WARNING] FETCH FAIL attempt=0 url=https://asianhealthcarefund.com/people err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/people
+2025-12-24 11:52:36,939 [WARNING] FETCH FAIL attempt=1 url=https://asianhealthcarefund.com/people err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/people
+2025-12-24 11:52:37,605 [WARNING] FETCH FAIL attempt=2 url=https://asianhealthcarefund.com/people err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/people
+2025-12-24 11:52:41,230 [WARNING] FETCH FAIL attempt=0 url=https://asianhealthcarefund.com/our-team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/our-team
+2025-12-24 11:52:41,872 [WARNING] FETCH FAIL attempt=1 url=https://asianhealthcarefund.com/our-team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/our-team
+2025-12-24 11:52:42,602 [WARNING] FETCH FAIL attempt=2 url=https://asianhealthcarefund.com/our-team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/our-team
+2025-12-24 11:52:44,295 [WARNING] FETCH FAIL attempt=0 url=https://asianhealthcarefund.com/team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/team
+2025-12-24 11:52:44,957 [WARNING] FETCH FAIL attempt=1 url=https://asianhealthcarefund.com/team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/team
+2025-12-24 11:52:45,608 [WARNING] FETCH FAIL attempt=2 url=https://asianhealthcarefund.com/team err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/team
+2025-12-24 11:52:47,682 [WARNING] FETCH FAIL attempt=0 url=https://asianhealthcarefund.com/approach err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/approach
+2025-12-24 11:52:48,332 [WARNING] FETCH FAIL attempt=1 url=https://asianhealthcarefund.com/approach err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/approach
+2025-12-24 11:52:49,022 [WARNING] FETCH FAIL attempt=2 url=https://asianhealthcarefund.com/approach err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/approach
+2025-12-24 11:52:54,920 [WARNING] FETCH FAIL attempt=0 url=https://asianhealthcarefund.com/press err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/press
+2025-12-24 11:52:55,597 [WARNING] FETCH FAIL attempt=1 url=https://asianhealthcarefund.com/press err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/press
+2025-12-24 11:52:56,260 [WARNING] FETCH FAIL attempt=2 url=https://asianhealthcarefund.com/press err=404 Client Error: Not Found for url: https://asianhealthcarefund.com/press
+2025-12-24 11:53:03,162 [INFO] SKIP non-HTML Content-Type=text/plain url=https://www.linkedin.com/robots.txt
+2025-12-24 11:53:04,430 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/sitemap.xml err=404 Client Error: Not Found for url: https://www.linkedin.com/sitemap.xml
+2025-12-24 11:53:05,365 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/sitemap.xml err=404 Client Error: Not Found for url: https://www.linkedin.com/sitemap.xml
+2025-12-24 11:53:06,632 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.linkedin.com/sitemap_index.xml
+2025-12-24 11:53:07,511 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.linkedin.com/sitemap_index.xml
+2025-12-24 11:53:08,837 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/funds err=404 Client Error: Not Found for url: https://www.linkedin.com/funds
+2025-12-24 11:53:09,704 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/funds err=404 Client Error: Not Found for url: https://www.linkedin.com/funds
+2025-12-24 11:53:10,585 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/funds err=404 Client Error: Not Found for url: https://www.linkedin.com/funds
+2025-12-24 11:53:18,962 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/people err=404 Client Error: Not Found for url: https://www.linkedin.com/people
+2025-12-24 11:53:19,850 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/people err=404 Client Error: Not Found for url: https://www.linkedin.com/people
+2025-12-24 11:53:21,986 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/investments err=404 Client Error: Not Found for url: https://www.linkedin.com/investments
+2025-12-24 11:53:22,896 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/investments err=404 Client Error: Not Found for url: https://www.linkedin.com/investments
+2025-12-24 11:53:23,819 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/investments err=404 Client Error: Not Found for url: https://www.linkedin.com/investments
+2025-12-24 11:53:25,137 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/our-team err=404 Client Error: Not Found for url: https://www.linkedin.com/our-team
+2025-12-24 11:53:26,027 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/our-team err=404 Client Error: Not Found for url: https://www.linkedin.com/our-team
+2025-12-24 11:53:26,914 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/our-team err=404 Client Error: Not Found for url: https://www.linkedin.com/our-team
+2025-12-24 11:53:28,275 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/fund err=404 Client Error: Not Found for url: https://www.linkedin.com/fund
+2025-12-24 11:53:29,159 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/fund err=404 Client Error: Not Found for url: https://www.linkedin.com/fund
+2025-12-24 11:53:30,037 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/fund err=404 Client Error: Not Found for url: https://www.linkedin.com/fund
+2025-12-24 11:53:31,307 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/contact err=404 Client Error: Not Found for url: https://www.linkedin.com/contact
+2025-12-24 11:53:32,189 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/contact err=404 Client Error: Not Found for url: https://www.linkedin.com/contact
+2025-12-24 11:53:33,063 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/contact err=404 Client Error: Not Found for url: https://www.linkedin.com/contact
+2025-12-24 11:53:37,537 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/portfolio err=404 Client Error: Not Found for url: https://www.linkedin.com/portfolio
+2025-12-24 11:53:38,436 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/portfolio err=404 Client Error: Not Found for url: https://www.linkedin.com/portfolio
+2025-12-24 11:53:39,321 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/portfolio err=404 Client Error: Not Found for url: https://www.linkedin.com/portfolio
+2025-12-24 11:53:40,706 [WARNING] FETCH FAIL attempt=0 url=https://www.linkedin.com/approach err=403 Client Error: Forbidden for url: https://business.linkedin.com/marketing-solutions/cx/21/08/marketing-solutions-podcast-b?src=re-pod&trk=approach&mcid=7282830247681568788&veh=approach
+2025-12-24 11:53:41,603 [WARNING] FETCH FAIL attempt=1 url=https://www.linkedin.com/approach err=403 Client Error: Forbidden for url: https://business.linkedin.com/marketing-solutions/cx/21/08/marketing-solutions-podcast-b?src=re-pod&trk=approach&mcid=7282830247681568788&veh=approach
+2025-12-24 11:53:42,502 [WARNING] FETCH FAIL attempt=2 url=https://www.linkedin.com/approach err=403 Client Error: Forbidden for url: https://business.linkedin.com/marketing-solutions/cx/21/08/marketing-solutions-podcast-b?src=re-pod&trk=approach&mcid=7282830247681568788&veh=approach
+2025-12-24 11:53:43,832 [INFO] SKIP non-HTML Content-Type=text/plain; charset=UTF-8 url=https://www.unicornivc.com/robots.txt
+2025-12-24 11:53:59,944 [INFO] SKIP non-HTML Content-Type=text/plain url=https://gajacapital.com/robots.txt
+2025-12-24 11:54:05,930 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://gajacapital.com/sitemap_index.xml
+2025-12-24 11:54:07,142 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://gajacapital.com/sitemap_index.xml
+2025-12-24 11:54:08,725 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/funds err=404 Client Error: Not Found for url: https://gajacapital.com/funds
+2025-12-24 11:54:09,905 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/funds err=404 Client Error: Not Found for url: https://gajacapital.com/funds
+2025-12-24 11:54:11,230 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/funds err=404 Client Error: Not Found for url: https://gajacapital.com/funds
+2025-12-24 11:54:12,827 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/our-team err=404 Client Error: Not Found for url: https://gajacapital.com/our-team
+2025-12-24 11:54:13,988 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/our-team err=404 Client Error: Not Found for url: https://gajacapital.com/our-team
+2025-12-24 11:54:15,121 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/our-team err=404 Client Error: Not Found for url: https://gajacapital.com/our-team
+2025-12-24 11:54:23,259 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/blog err=404 Client Error: Not Found for url: https://gajacapital.com/blog
+2025-12-24 11:54:24,464 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/blog err=404 Client Error: Not Found for url: https://gajacapital.com/blog
+2025-12-24 11:54:25,769 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/blog err=404 Client Error: Not Found for url: https://gajacapital.com/blog
+2025-12-24 11:54:32,024 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/media err=404 Client Error: Not Found for url: https://gajacapital.com/media
+2025-12-24 11:54:33,369 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/media err=404 Client Error: Not Found for url: https://gajacapital.com/media
+2025-12-24 11:54:34,632 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/media err=404 Client Error: Not Found for url: https://gajacapital.com/media
+2025-12-24 11:54:36,200 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/about-us err=404 Client Error: Not Found for url: https://gajacapital.com/about-us
+2025-12-24 11:54:37,609 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/about-us err=404 Client Error: Not Found for url: https://gajacapital.com/about-us
+2025-12-24 11:54:38,806 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/about-us err=404 Client Error: Not Found for url: https://gajacapital.com/about-us
+2025-12-24 11:54:40,483 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/press err=404 Client Error: Not Found for url: https://gajacapital.com/press
+2025-12-24 11:54:41,691 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/press err=404 Client Error: Not Found for url: https://gajacapital.com/press
+2025-12-24 11:54:43,107 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/press err=404 Client Error: Not Found for url: https://gajacapital.com/press
+2025-12-24 11:54:44,700 [WARNING] FETCH FAIL attempt=0 url=https://gajacapital.com/insights err=404 Client Error: Not Found for url: https://gajacapital.com/insights
+2025-12-24 11:54:46,072 [WARNING] FETCH FAIL attempt=1 url=https://gajacapital.com/insights err=404 Client Error: Not Found for url: https://gajacapital.com/insights
+2025-12-24 11:54:47,226 [WARNING] FETCH FAIL attempt=2 url=https://gajacapital.com/insights err=404 Client Error: Not Found for url: https://gajacapital.com/insights
+2025-12-24 11:54:48,477 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/robots.txt err=404 Client Error: Not Found for url: https://www.athenainvestments.in/robots.txt
+2025-12-24 11:54:49,166 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/robots.txt err=404 Client Error: Not Found for url: https://www.athenainvestments.in/robots.txt
+2025-12-24 11:54:50,218 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/sitemap.xml err=404 Client Error: Not Found for url: https://www.athenainvestments.in/sitemap.xml
+2025-12-24 11:54:50,872 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/sitemap.xml err=404 Client Error: Not Found for url: https://www.athenainvestments.in/sitemap.xml
+2025-12-24 11:54:51,940 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.athenainvestments.in/sitemap_index.xml
+2025-12-24 11:54:52,615 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.athenainvestments.in/sitemap_index.xml
+2025-12-24 11:54:53,706 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/funds err=404 Client Error: Not Found for url: https://www.athenainvestments.in/funds
+2025-12-24 11:54:54,373 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/funds err=404 Client Error: Not Found for url: https://www.athenainvestments.in/funds
+2025-12-24 11:54:55,036 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/funds err=404 Client Error: Not Found for url: https://www.athenainvestments.in/funds
+2025-12-24 11:54:56,101 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/companies err=404 Client Error: Not Found for url: https://www.athenainvestments.in/companies
+2025-12-24 11:54:56,773 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/companies err=404 Client Error: Not Found for url: https://www.athenainvestments.in/companies
+2025-12-24 11:54:57,441 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/companies err=404 Client Error: Not Found for url: https://www.athenainvestments.in/companies
+2025-12-24 11:54:58,493 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/fund err=404 Client Error: Not Found for url: https://www.athenainvestments.in/fund
+2025-12-24 11:54:59,142 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/fund err=404 Client Error: Not Found for url: https://www.athenainvestments.in/fund
+2025-12-24 11:54:59,807 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/fund err=404 Client Error: Not Found for url: https://www.athenainvestments.in/fund
+2025-12-24 11:55:02,952 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/media err=404 Client Error: Not Found for url: https://www.athenainvestments.in/media
+2025-12-24 11:55:03,625 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/media err=404 Client Error: Not Found for url: https://www.athenainvestments.in/media
+2025-12-24 11:55:04,281 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/media err=404 Client Error: Not Found for url: https://www.athenainvestments.in/media
+2025-12-24 11:55:06,454 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/our-team err=404 Client Error: Not Found for url: https://www.athenainvestments.in/our-team
+2025-12-24 11:55:07,110 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/our-team err=404 Client Error: Not Found for url: https://www.athenainvestments.in/our-team
+2025-12-24 11:55:07,765 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/our-team err=404 Client Error: Not Found for url: https://www.athenainvestments.in/our-team
+2025-12-24 11:55:08,841 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/blog err=404 Client Error: Not Found for url: https://www.athenainvestments.in/blog
+2025-12-24 11:55:09,500 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/blog err=404 Client Error: Not Found for url: https://www.athenainvestments.in/blog
+2025-12-24 11:55:10,179 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/blog err=404 Client Error: Not Found for url: https://www.athenainvestments.in/blog
+2025-12-24 11:55:12,337 [WARNING] FETCH FAIL attempt=0 url=https://www.athenainvestments.in/people err=404 Client Error: Not Found for url: https://www.athenainvestments.in/people
+2025-12-24 11:55:13,013 [WARNING] FETCH FAIL attempt=1 url=https://www.athenainvestments.in/people err=404 Client Error: Not Found for url: https://www.athenainvestments.in/people
+2025-12-24 11:55:13,685 [WARNING] FETCH FAIL attempt=2 url=https://www.athenainvestments.in/people err=404 Client Error: Not Found for url: https://www.athenainvestments.in/people
+2025-12-24 11:55:16,474 [INFO] SKIP non-HTML Content-Type=text/plain url=https://www.ascertiscredit.com/robots.txt
+2025-12-24 11:55:17,888 [INFO] SKIP non-HTML Content-Type=application/rss+xml url=https://www.ascertiscredit.com/sitemap.xml
+2025-12-24 11:55:19,388 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/sitemap_index.xml
+2025-12-24 11:55:20,085 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/sitemap_index.xml err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/sitemap_index.xml
+2025-12-24 11:55:21,740 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/funds err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/funds
+2025-12-24 11:55:22,425 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/funds err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/funds
+2025-12-24 11:55:23,114 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/funds err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/funds
+2025-12-24 11:55:25,791 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/strategy err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/strategy
+2025-12-24 11:55:26,472 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/strategy err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/strategy
+2025-12-24 11:55:27,169 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/strategy err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/strategy
+2025-12-24 11:55:28,861 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/leadership err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/leadership
+2025-12-24 11:55:29,565 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/leadership err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/leadership
+2025-12-24 11:55:30,266 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/leadership err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/leadership
+2025-12-24 11:55:34,513 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/news err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/news
+2025-12-24 11:55:35,204 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/news err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/news
+2025-12-24 11:55:35,905 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/news err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/news
+2025-12-24 11:55:37,398 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/companies err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/companies
+2025-12-24 11:55:38,135 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/companies err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/companies
+2025-12-24 11:55:38,834 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/companies err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/companies
+2025-12-24 11:55:40,315 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/team
+2025-12-24 11:55:41,017 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/team
+2025-12-24 11:55:41,706 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/team
+2025-12-24 11:55:43,188 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/our-team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/our-team
+2025-12-24 11:55:43,875 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/our-team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/our-team
+2025-12-24 11:55:44,577 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/our-team err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/our-team
+2025-12-24 11:55:46,092 [WARNING] FETCH FAIL attempt=0 url=https://www.ascertiscredit.com/investments err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/investments
+2025-12-24 11:55:47,007 [WARNING] FETCH FAIL attempt=1 url=https://www.ascertiscredit.com/investments err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/investments
+2025-12-24 11:55:47,674 [WARNING] FETCH FAIL attempt=2 url=https://www.ascertiscredit.com/investments err=404 Client Error: Not Found for url: https://www.ascertiscredit.com/investments
+2025-12-24 11:55:50,724 [WARNING] FETCH FAIL attempt=0 url=https://www.eaaa.in/ err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 11:55:51,372 [WARNING] FETCH FAIL attempt=1 url=https://www.eaaa.in/ err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 11:55:52,023 [WARNING] FETCH FAIL attempt=2 url=https://www.eaaa.in/ err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 11:56:07,671 [WARNING] FETCH FAIL attempt=0 url=https://riverwalkholdings.com/media err=404 Client Error: Not Found for url: https://riverwalkholdings.com/media
+2025-12-24 11:56:08,963 [WARNING] FETCH FAIL attempt=1 url=https://riverwalkholdings.com/media err=404 Client Error: Not Found for url: https://riverwalkholdings.com/media
+2025-12-24 11:56:10,283 [WARNING] FETCH FAIL attempt=2 url=https://riverwalkholdings.com/media err=404 Client Error: Not Found for url: https://riverwalkholdings.com/media
+2025-12-24 12:29:29,191 [INFO] SKIP non-text Content-Type=text/plain; charset=utf-8 url=https://trivedacapital.com/robots.txt
+2025-12-24 12:30:53,379 [INFO] SKIP non-text Content-Type=text/plain url=https://asianhealthcarefund.com/robots.txt
+2025-12-24 12:31:26,578 [INFO] SKIP non-text Content-Type=text/plain url=https://www.linkedin.com/robots.txt
+2025-12-24 12:31:42,864 [INFO] SKIP non-text Content-Type=text/plain; charset=utf-8 url=https://www.unicornivc.com/robots.txt
+2025-12-24 12:32:33,048 [INFO] SKIP non-text Content-Type=text/plain url=https://gajacapital.com/robots.txt
+2025-12-24 12:33:24,702 [WARNING] FETCH FAIL url=https://www.athenainvestments.in/robots.txt attempt=1 err=404 Client Error: Not Found for url: https://www.athenainvestments.in/robots.txt
+2025-12-24 12:33:25,971 [WARNING] FETCH FAIL url=https://www.athenainvestments.in/robots.txt attempt=2 err=404 Client Error: Not Found for url: https://www.athenainvestments.in/robots.txt
+2025-12-24 12:33:37,251 [WARNING] FETCH FAIL url=https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php attempt=1 err=404 Client Error: Not Found for url: https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php
+2025-12-24 12:33:38,553 [WARNING] FETCH FAIL url=https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php attempt=2 err=404 Client Error: Not Found for url: https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php
+2025-12-24 12:33:39,818 [WARNING] FETCH FAIL url=https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php attempt=3 err=404 Client Error: Not Found for url: https://www.athenainvestments.in/products/athena-enhanced-equity-schema.php
+2025-12-24 12:33:43,648 [INFO] SKIP non-text Content-Type=application/pdf url=https://www.sebi.gov.in/sebi_data/commondocs/dec-2023/Athena_Alternative_Investments_Trust_AL_p.pdf
+2025-12-24 12:33:44,842 [INFO] SKIP non-text Content-Type=application/pdf url=https://www.sebi.gov.in/sebi_data/commondocs/dec-2023/Athena_Alternative_Investments_Trust_IG_p.pdf
+2025-12-24 12:33:57,051 [INFO] SKIP non-text Content-Type=text/plain url=https://www.ascertiscredit.com/robots.txt
+2025-12-24 12:34:18,139 [WARNING] FETCH FAIL url=https://www.eaaa.in/ attempt=1 err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 12:34:19,388 [WARNING] FETCH FAIL url=https://www.eaaa.in/ attempt=2 err=403 Client Error: Forbidden for url: https://www.eaaa.in/
+2025-12-24 12:34:20,631 [WARNING] FETCH FAIL url=https://www.eaaa.in/ attempt=3 err=403 Client Error: Forbidden for url: https://www.eaaa.in/

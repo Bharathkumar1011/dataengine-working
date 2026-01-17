@@ -1,0 +1,12 @@
+requests
+pyyaml
+tldextract
+python-dotenv
+beautifulsoup4
+duckduckgo-search
+groq
+lxml
+faiss-cpu
+sentence-transformers
+numpy
+requests

@@ -1,0 +1,19 @@
+{
+  "uuid": "229e701b-71b9-4035-84b9-67981fe6299b",
+  "name": "Edelweiss Alternative Investment Opportunities Trust",
+  "discovered_urls": {
+    "canonical_website": "https://www.eaaa.in/",
+    "canonical_linkedin": "https://www.linkedin.com/company/edelweissfin",
+    "internal_urls": [],
+    "social_urls": [
+      "https://www.linkedin.com/company/edelweissfin"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [],
+  "meta": {
+    "generated_at_unix": 1766559862,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

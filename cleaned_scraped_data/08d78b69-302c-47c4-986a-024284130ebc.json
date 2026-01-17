@@ -1,0 +1,111 @@
+{
+  "uuid": "08d78b69-302c-47c4-986a-024284130ebc",
+  "name": "GAJA CAPITAL INDIA FUND I",
+  "discovered_urls": {
+    "canonical_website": "https://gajacapital.com/",
+    "canonical_linkedin": "https://in.linkedin.com/company/gajacapital",
+    "internal_urls": [
+      "https://gajacapital.com/investments",
+      "https://gajacapital.com/sitemaps/collection-investments.xml",
+      "https://gajacapital.com/about",
+      "https://gajacapital.com/team",
+      "https://gajacapital.com/approach",
+      "https://gajacapital.com/news",
+      "https://gajacapital.com/sitemaps/collection-team.xml",
+      "https://gajacapital.com/sitemaps/collection-pages.xml",
+      "https://gajacapital.com/sitemaps/collection-docs.xml",
+      "https://gajacapital.com/",
+      "https://gajacapital.com/sitemaps/collection-videos.xml",
+      "https://gajacapital.com/sitemaps/collection-gaja-gives.xml"
+    ],
+    "social_urls": [
+      "https://in.linkedin.com/company/gajacapital",
+      "https://my.linkedin.com/company/gajacapital?trk=public_profile_experience-item_profile-section-card_image-click",
+      "https://x.com/GajaCapital",
+      "https://www.youtube.com/watch?v=a-_4qR9qsQU&ab_channel=NDTVProfit",
+      "https://www.youtube.com/watch?v=RAjk_kikTMY&list=PPSV&ab_channel=ETNOW",
+      "https://www.youtube.com/watch?v=Y-TQz9irvLU",
+      "https://www.linkedin.com/posts/livemint_mintiis2025-mintinvestmentsummit-vcfunding-activity-7311631808561913856-VWig?utm_source=share&utm_medium=member_ios&rcm=ACoAAAARvOIBpLfBjIlY1dPzXyPEoQhqYh_-Tj0",
+      "https://www.youtube.com/watch?v=h3coNGfXN-8",
+      "https://www.youtube.com/watch?v=Eqnp9naK8vU"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [
+    {
+      "source_type": "official_website",
+      "url": "https://gajacapital.com/",
+      "final_url": "https://gajacapital.com/",
+      "title": "Home | Gaja Capital",
+      "content": "Independent capital, investing in India’s mid-market leaders Amber Signzy Xpressbees RBL Bank Educational Initiatives Massive Avendus Kinara Suryoday SportzVillage Bakers Circle EuroKids Gaja Capital partners with entrepreneurs to build leading businesses in India's mid-market India's Fractal Analytics bets heavily on R&D in AI race ahead of IPO 19 Nov 2025 Gaja Capital Business Book Prize Announces Shortlist for 2025 12 Nov 2025 The sweet spot for Gaja Capital lies in growth-stage and buyout deals 28 Sep 2025 Are you an ambitious leader looking to grow? Find out how we help entrepreneurs with scale and transformation. Corporate Office Gaja Capital 1402, Tower 2B One World Center Senapati Bapat Marg Lower Parel, Delisle Road Mumbai – 400013 +91 22 2421-2280 info@gajacapital.com Company name: Gaja Alternative Asset Management Limited (Formerly Known as Gaja Alternative Asset Management Private Limited) CIN: U67190DL1999PLC099260 Registered office address: 302, 3rd Floor, Kanchenjunga Building, 18, Barakhamba Road, Connaught Place, Central Delhi, New Delhi - 110001, India"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/investments",
+      "final_url": "https://gajacapital.com/investments",
+      "title": "Investments | Gaja Capital",
+      "content": "We provide capital to entrepreneurs aspiring to build leading mid-market businesses in India All Current Past People Home Finance Fractal Analytics Eggoz Amber Signzy Leadsquared Xpressbees RBL Bank Educational Initiatives Massive Avendus Kinara Suryoday SportzVillage Bakers Circle G.O.A.T Haldia Coke & Chemicals TeamLease Bonanza CL Educate Corporate Office Gaja Capital 1402, Tower 2B One World Center Senapati Bapat Marg Lower Parel, Delisle Road Mumbai – 400013 +91 22 2421-2280 info@gajacapital.com Company name: Gaja Alternative Asset Management Limited (Formerly Known as Gaja Alternative Asset Management Private Limited) CIN: U67190DL1999PLC099260 Registered office address: 302, 3rd Floor, Kanchenjunga Building, 18, Barakhamba Road, Connaught Place, Central Delhi, New Delhi - 110001, India"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/sitemaps/collection-investments.xml",
+      "final_url": "https://gajacapital.com/sitemaps/collection-investments.xml",
+      "title": "",
+      "content": "https://gajacapital.com/investments/eurokids 2025-12-04T17:08:49+00:00 daily 0.5 https://gajacapital.com/investments/signzy 2025-12-04T17:06:43+00:00 https://gajacapital.com/investments/avendus 2025-12-04T17:07:47+00:00 https://gajacapital.com/investments/bakers-circle 2025-12-04T17:08:37+00:00 https://gajacapital.com/investments/carnation 2025-03-04T11:25:43+00:00 https://gajacapital.com/investments/cl-educate 2025-03-04T11:27:47+00:00 https://gajacapital.com/investments/educational-initiatives 2025-12-04T17:07:24+00:00 https://gajacapital.com/investments/john-distilleries 2025-12-04T17:09:01+00:00 https://gajacapital.com/investments/kinara 2025-12-04T17:07:59+00:00 https://gajacapital.com/investments/rbl-bank 2025-12-04T17:07:13+00:00 https://gajacapital.com/investments/suryoday 2025-12-04T17:08:11+00:00 https://gajacapital.com/investments/xpressbees 2025-12-04T17:06:57+00:00 https://gajacapital.com/investments/amber 2025-12-04T17:04:11+00:00 https://gajacapital.com/investments/sportzvillage 2025-12-04T17:08:23+00:00 https://gajacapital.com/investments/teamlease 2025-12-04T17:09:14+00:00 https://gajacapital.com/investments/bonanza 2025-05-27T09:59:28+00:00 https://gajacapital.com/investments/haldia-coke-chemicals 2025-05-27T09:59:31+00:00 https://gajacapital.com/investments/goat 2025-06-03T07:34:46+00:00 https://gajacapital.com/investments/massive 2025-12-04T17:07:35+00:00 https://gajacapital.com/investments/leadsquared 2025-06-25T16:44:14+00:00 https://gajacapital.com/investments/eggoz 2025-07-01T20:06:53+00:00 https://gajacapital.com/investments/fractal-analytics 2025-12-05T05:48:38+00:00 https://gajacapital.com/investments/people-home-finance 2025-12-05T06:26:40+00:00"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/about",
+      "final_url": "https://gajacapital.com/about",
+      "title": "About | Gaja Capital",
+      "content": "Partner for India’s future mid-market leaders About Us Gaja Capital partners with entrepreneurs to build leading businesses in India's mid-market. With our extensive experience, we have developed a differentiated alpha-oriented strategy focused on high-growth sectors such as digital technology, consumer, financial services and education. Incorporated in 1999, the firm is led by a group of experienced professionals with established track record in alternative asset management in India. A mix of investing and operational experience enables us to deliver tangible value beyond capital to our partner entrepreneurs. One of our fundamental philosophies has been to align our interest with those of our investors and partner entrepreneurs by investing significant capital of our own in our strategies. Our Approach We invest in entrepreneurs with a shared vision to build leading mid-market businesses. Our strength is identifying the potential in these companies through systematic coverage. With our extensive experience, we have built a customized investment strategy for the needs of the mid-market segment. Our investments are assessed, and our input measured, in three areas; scale, transformation and partnership. Scale We look at a business within its wider context. What is happening in that sector? Can this company be a leader? What would that take to achieve? Our team has multi-sector expertise and backed with specific research each member is empowered to act decisively. Transformation The right kind of growth – real and lasting – can only happen with the right kind of input and support. Success comes from identifying and dealing with the pain points that all businesses encounter. That is why we are committed to our relationships. Your problems are our problems and we offer strategic input to overcome them. This can be new business development, senior level hiring, business planning, better governance, or raising funds and restructuring. We look at these challenges as opportunities to make the difference. Partnership We invest our own capital alongside our investors. It puts us where we want to be – understanding the needs and expectations of entrepreneurs and maximizing returns for our investors. PRI We seek to hold ourselves accountable in terms of ESG compliance and investing responsibly. In 2015, we adopted ESG standards in our investment approach, and in 2022, became a signatory to Principles for Responsible Investment (PRI), an investor initiative in partnership with UNEP Finance Initiative and UN Global Compact. \"They are out much more than us and were important in bringing an outside in perspective to capital markets, acquisitions and public policy. They were important partners in building the company and putting together an IPO that worked for everybody.\" Manish Sabharwal Chairman and Co-founder, TeamLease \"With their clear thought process and continuous desire to push the extra mile, Gaja Capital has helped grow this business at pace. Considering the control barriers in the space in which we operate, Gaja Capital added value in Corporate Governance and has become an integral part of our business.\" Paul P. John Chairman & Managing Director, John Distilleries Our Funds Name of Fund Manager Gaja Alternative Asset Management Limited Gaja Capital India AIF Trust Category II IN/AIF2/13-14/0093 Gaja Capital India Fund 2020 LLP IN/AIF2/20-21/0860 Gaja Capital India Fund 2020 (Feeder Fund) IN/AIF2/20-21/0861 We understand the power of investing in people Discover the organisations we are supporting with Gaja Gives Recents Investments All Current Past People Home Finance Fractal Analytics Eggoz Amber Signzy Leadsquared Xpressbees RBL Bank Educational Initiatives Massive Avendus Kinara Suryoday SportzVillage Bakers Circle G.O.A.T Haldia Coke & Chemicals TeamLease Bonanza CL Educate Corporate Office Gaja Capital 1402, Tower 2B One World Center Senapati Bapat Marg Lower Parel, Delisle Road Mumbai – 400013 +91 22 2421-2280 info@gajacapital.com Company name: (Formerly Known as Gaja Alternative Asset Management Private Limited) CIN: U67190DL1999PLC099260 Registered office address: 302, 3rd Floor, Kanchenjunga Building, 18, Barakhamba Road, Connaught Place, Central Delhi, New Delhi - 110001, India"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/team",
+      "final_url": "https://gajacapital.com/team",
+      "title": "Team | Gaja Capital",
+      "content": "Experienced team with an established track-record Board of Directors Committees Team Advisors Upendra Kumar Sinha Non-executive Chairman Ranjit Jayant Shah Executive Vice-chairman Gopal Jain Managing Director & Chief Executive Officer Imran Jafar Executive Director Arindam Kumar Bhattacharya Independent Director Shailesh Vishnubhai Haribhakti Shital Mehra Manish Sabharwal Non-executive Director Prithvi Pal Singh Haldea Audit Committee Chairperson Nomination and Remuneration Committee Stakeholder Relationship Committee Risk Management Committee Abhinav Jain Chief Financial Officer Corporate Social Responsibility Committee Sushane Chopra Partner Dheeraj Prasad Devata Himanshu Shah Operating Partner Vinit Barve Director Viplove Bhargava Senior Manager – Investor Relations Ishu Jain Company Secretary & Compliance Officer Kaustubh Kumar Senior Principal Shivam Jindal Principal Mukund Kothari Senior Associate Rajat Chaturvedi Senapati Bapat Marg Lower Parel, Delisle Road Mumbai – 400013 +91 22 2421-2280 info@gajacapital.com Company name: Gaja Alternative Asset Management Limited (Formerly Known as Gaja Alternative Asset Management Private Limited) CIN: U67190DL1999PLC099260 Registered office address: 302, 3rd Floor, Kanchenjunga Building, 18, Barakhamba Road, Connaught Place, Central Delhi, New Delhi - 110001, India"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/news",
+      "final_url": "https://gajacapital.com/news",
+      "title": "News | Gaja Capital",
+      "content": "India's Fractal Analytics bets heavily on R&D in AI race ahead of IPO News | 19 Nov 2025 | Reuters Gaja Capital Business Book Prize Announces Shortlist for 2025 News | 12 Nov 2025 | Livemint The sweet spot for Gaja Capital lies in growth-stage and buyout deals News | 28 Sep 2025 | Entrepreneur IndiaAI Mission: Govt selects 8 players including Tech Mahindra, Fractal Analytics, BharatGen, Avataar AI for building LLMs News | 18 Sep 2025 | The Hindu Businessline Edtech firm Educational Initiatives acquires Open Door Education for undisclosed amount News | 17 Sep 2025 | Economic Times Sportz Village Foundation’s #SportForChange Program Impacts Over 88,000 Children in 2024-25 News | 13 Sep 2025 | The CSR Universe Gaja Capital, Accel, Others Team Up To Back Indian Deep-Tech Startups News | 03 Sep 2025 | VCCircle Govt Must Allow Domestic Savings to Play a Greater Role in Private Markets, Says Gopal Jain News | 01 Sep 2025 | Outlook Business TPG, Apax, Gaja-backed AI firm Fractal Analytics files for ₹4,900 cr IPO News | 13 Aug 2025 | Fortune India Weaver Services completes acquisition of Capital India Home Loans after regulatory approval News | 12 Aug 2025 | Economic Times Domestic capital must anchor India’s PE future: Gaja Capital’s Gopal Jain News | 22 Jul 2025 | MoneyControl Businesses that are national champions must go public: Gopal Jain, Gaja Capital News | 16 Jul 2025 | MoneyControl Gaja Capital, others bet on Fractal at $2.44-bn valuation as Apax pares stake News | 15 Jul 2025 | VCCircle Eggoz raises $20 million funding led by Gaja Capital News | 30 Jun 2025 | The Economic Times From UPI to AI: India's digital leap creates rich ground for private equity play News | 23 Jun 2025 | PE Hub A symbiotic relationship is forming between Indian entrepreneurs and domestic capital: Experts News | 04 Apr 2025 | Mint Expert Gopal Jain Answers: Tax Savings to Boost Consumer Spending | What’s the Impact? News | 05 Feb 2025 | NDTV Budget 2025: Startups & VCs Eye Tax Breaks, Deeptech Funds, and Growth Boost | Startup Central News | 27 Jan 2025 | ET Now This Man Is Transforming Millions of Indian Classrooms with AI! | Ft. Pranav Kothari News | 10 Jan 2025 | YouTube Gaja Capital’s Gopal Jain talks about Investment outlook for 2025 News | 31 Dec 2024 | NDTV Profit Gaja Capital’s Gopal Jain talk to Prashant Nair & Mangalam Maloo about the longer investment horizon News | 18 Dec 2024 | CNBC TV18 Gaja Talks 2024: Announcing the Gaja Capital Business Book Prize Winner News | 11 Dec 2024 | Livemint Sonu Bhasin’s biography of Lala Shri Ram bags Gaja Capital Business Book Prize News | 06 Dec 2024 | Livemint Gaja Capital Business Book Prize announces the shortlist for 2024 News | 07 Oct 2024 | Livemint Corporate Office Gaja Capital 1402, Tower 2B One World Center Senapati Bapat Marg Lower Parel, Delisle Road Mumbai – 400013 +91 22 2421-2280 info@gajacapital.com Company name: Gaja Alternative Asset Management Limited (Formerly Known as Gaja Alternative Asset Management Private Limited) CIN: U67190DL1999PLC099260 Registered office address: 302, 3rd Floor, Kanchenjunga Building, 18, Barakhamba Road, Connaught Place, Central Delhi, New Delhi - 110001, India"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/sitemaps/collection-team.xml",
+      "final_url": "https://gajacapital.com/sitemaps/collection-team.xml",
+      "title": "",
+      "content": "https://gajacapital.com/team/siddharth-gupta 2025-03-18T11:04:38+00:00 daily 0.5 https://gajacapital.com/team/shivam-jindal 2025-06-02T11:23:19+00:00 https://gajacapital.com/team/arijit-mukherjee 2025-06-03T11:59:26+00:00 https://gajacapital.com/team/viplove-bhargava 2025-06-03T16:08:40+00:00 https://gajacapital.com/team/rajat-chaturvedi 2025-06-13T09:40:00+00:00 https://gajacapital.com/team/faiz-bhanji 2025-06-13T09:40:25+00:00 https://gajacapital.com/team/himanshu-shah 2025-06-23T12:53:04+00:00 https://gajacapital.com/team/aseem-chandra 2025-06-23T13:34:56+00:00 https://gajacapital.com/team/david-levin 2025-06-23T13:40:06+00:00 https://gajacapital.com/team/sanjay-patel 2025-06-23T14:23:53+00:00 https://gajacapital.com/team/ayon-banerjee 2025-06-23T20:59:23+00:00 https://gajacapital.com/team/ranjit-shah 2025-07-03T09:02:25+00:00 https://gajacapital.com/team/abhinav-jain 2025-07-03T09:03:07+00:00 https://gajacapital.com/team/dheeraj-devata 2025-07-03T09:07:15+00:00 https://gajacapital.com/team/upendra-kumar-sinha 2025-07-03T09:08:11+00:00 https://gajacapital.com/team/prithvi-haldea 2025-07-03T09:09:57+00:00 https://gajacapital.com/team/arindam-bhattacharya 2025-07-03T09:10:47+00:00 https://gajacapital.com/team/shital-mehra 2025-07-03T09:11:17+00:00 https://gajacapital.com/team/janhavi-navrang 2025-07-03T09:13:08+00:00 https://gajacapital.com/team/vinit-barve 2025-07-09T08:42:33+00:00 https://gajacapital.com/team/sushane-chopra 2025-07-11T10:15:31+00:00 https://gajacapital.com/team/kaustubh-kumar 2025-08-29T06:26:09+00:00 https://gajacapital.com/team/mukund-kothari 2025-08-29T12:20:08+00:00 https://gajacapital.com/team/gopal-jain 2025-11-27T07:03:07+00:00 https://gajacapital.com/team/imran-jafar 2025-11-27T07:03:42+00:00 https://gajacapital.com/team/manish-sabharwal 2025-11-27T07:07:16+00:00 https://gajacapital.com/team/shailesh-haribhakti 2025-11-27T07:11:47+00:00 https://gajacapital.com/team/ishu-jain 2025-12-04T09:07:14+00:00"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/sitemaps/collection-pages.xml",
+      "final_url": "https://gajacapital.com/sitemaps/collection-pages.xml",
+      "title": "",
+      "content": "https://gajacapital.com/book-prize 2024-12-05T15:33:39+00:00 daily 0.5 https://gajacapital.com/gaja-gives 2025-12-05T05:55:55+00:00 https://gajacapital.com/investor-relations 2024-12-18T09:21:28+00:00 https://gajacapital.com/news 2024-12-05T15:35:22+00:00 https://gajacapital.com/privacy-cookies 2024-12-09T18:07:40+00:00 https://gajacapital.com/terms-of-use 2025-12-03T11:22:02+00:00 https://gajacapital.com/about 2025-12-05T06:04:28+00:00 https://gajacapital.com 2025-12-05T06:28:41+00:00 https://gajacapital.com/approach 2025-12-04T16:56:05+00:00 https://gajacapital.com/team 2025-12-04T16:50:21+00:00 https://gajacapital.com/investor-relations/reports-and-publications 2025-12-11T11:54:33+00:00 https://gajacapital.com/investor-relations/corporate-governance 2025-12-05T11:50:16+00:00 https://gajacapital.com/investments 2025-12-05T06:05:08+00:00"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/sitemaps/collection-videos.xml",
+      "final_url": "https://gajacapital.com/sitemaps/collection-videos.xml",
+      "title": "",
+      "content": "https://gajacapital.com/protected/ef5491e8-4dae-4d9c-96c0-0c1e5d8f7fac 2025-12-11T10:05:14+00:00 daily 0.5 https://gajacapital.com/protected/5bacc24b-00e8-4df2-ae17-fc4e4027162b 2025-11-27T15:50:43+00:00 https://gajacapital.com/protected/37ab6015-7d74-48c4-b941-b3e1854d31d7 2025-12-11T11:44:38+00:00 https://gajacapital.com/protected/6eab2b5a-f0a3-4619-aec0-42b0af24b2bf 2025-12-11T20:19:38+00:00"
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://gajacapital.com/sitemaps/collection-gaja-gives.xml",
+      "final_url": "https://gajacapital.com/sitemaps/collection-gaja-gives.xml",
+      "title": "",
+      "content": "https://gajacapital.com/gaja-gives/ashoka-university 2025-12-05T05:58:48+00:00 daily 0.5 https://gajacapital.com/gaja-gives/central-square-foundation 2024-12-20T16:00:48+00:00 https://gajacapital.com/gaja-gives/centre-for-civil-society 2025-12-05T05:56:49+00:00 https://gajacapital.com/gaja-gives/jagriti-yatra 2024-12-20T16:06:22+00:00 https://gajacapital.com/gaja-gives/jimmy-s-billimoria-foundation 2025-12-05T05:57:23+00:00 https://gajacapital.com/gaja-gives/katalyst 2024-12-20T16:08:00+00:00 https://gajacapital.com/gaja-gives/leaders-quest 2024-12-20T16:09:37+00:00 https://gajacapital.com/gaja-gives/olympic-gold-quest 2024-12-20T16:07:15+00:00 https://gajacapital.com/gaja-gives/plaksha 2025-12-05T05:58:14+00:00"
+    }
+  ],
+  "meta": {
+    "generated_at_unix": 1766559800,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

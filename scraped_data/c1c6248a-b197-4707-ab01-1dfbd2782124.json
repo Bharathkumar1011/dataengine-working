@@ -1,0 +1,296 @@
+{
+  "uuid": "c1c6248a-b197-4707-ab01-1dfbd2782124",
+  "name": "AHF Investment Trust",
+  "discovered_urls": {
+    "canonical_website": "https://asianhealthcarefund.com/",
+    "canonical_linkedin": "https://in.linkedin.com/company/asian-healthcare-fund",
+    "internal_urls": [
+      "https://asianhealthcarefund.com/portfolio-sitemap.xml",
+      "https://asianhealthcarefund.com/portfolio/healthspring/",
+      "https://asianhealthcarefund.com/contact-us",
+      "https://asianhealthcarefund.com/about-us",
+      "https://asianhealthcarefund.com/portfolio/forus-health/",
+      "https://asianhealthcarefund.com/about",
+      "https://asianhealthcarefund.com/portfolio",
+      "https://asianhealthcarefund.com/portfolio/ben-franklin/",
+      "https://asianhealthcarefund.com/portfolio/sabka-dentist/",
+      "https://asianhealthcarefund.com/contact",
+      "https://asianhealthcarefund.com/about-us/",
+      "https://asianhealthcarefund.com/author-sitemap.xml"
+    ],
+    "social_urls": [
+      "https://in.linkedin.com/company/asian-healthcare-fund",
+      "https://www.linkedin.com/company/aids-healthcare-foundation",
+      "https://www.linkedin.com/company/ahf-affordable-housing-finance",
+      "https://pe.linkedin.com/company/asian-healthcare-fund?trk=similar-pages_result-card_full-click"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [
+    {
+      "source_type": "official_website",
+      "url": "https://asianhealthcarefund.com/",
+      "final_url": "https://asianhealthcarefund.com/",
+      "title": "Home - Asian HealthCare Fund",
+      "content": "Building a healthier tomorrow We are a healthcare-focused private equity fund that backs promising & disruptive healthcare businesses and thus acts as a catalyst in providing better healthcare for everyone. Know More About Us 1. Pharma and Bio Pharma 2. Healthcare Delivery 3. Healthcare Technology Nurturing growth for India’s healthcare vistas As a focused investor, we strive to create a positive impact by investing in businesses with high growth potential and ability to change the healthcare landscape. We aim to add value to the portfolio companies in a manner that is above and beyond significant financial returns WHEN DO WE INVEST Prioritizing and nurturing growth Healthcare investing requires a multifaceted approach to address the various challenges critical for sustainable, long-term value creation. As a sector specialist, we use our expertise and global networks to resolve the many complex issues faced by our portfolio companies and help to maximize value for all stakeholders. EARLY GROWTH STAGE LATE STAGE PRIVATE EQUITY PRE IPO WHAT DO WE LOOK FOR Partnering with the innovators of today, building the leaders of tomorrow We are keen to work with exceptional teams with innovative & exceptional business ideas, products & models that can revolutionize the current healthcare landscape. ADDRESSABLE MARKET SIZE QUALITY OF ENTREPRENEUR SCALABLE BUSINESS MODEL ATTRACTIVE UNIT revolutionize healthcare Sector Expertise VAST NETWORK IN HEALTHCARE Strategic support Extensive operating experience Asian Healthcare Fund (AHF) is a premier Private Equity platform focused on investments in Healthcare and related areas. AHF has a seasoned senior leadership that has experience in building major healthcare businesses. Our deep domain knowledge and thesis-driven approach have led to our track record of investment success. Our efforts today ensure a healthier tomorrow. Given AHF’s extensive operating experience and our Team’s extensive network in the healthcare ecosystem we leverage our network to help businesses. AHF works closely with portfolio companies in key strategic & operational areas including Market expansion, New Product development & introduction, Recruitment of senior talent, Acquisitions, Partnerships and Fundraising The Asian Healthcare Fund team has strong operating skill sets with complementary healthcare & Investments backgrounds and have the experience of building & growing healthcare companies in the past. AHF is backed by leading global financial and strategic investors. MEET THE TEAM Another day, another opportunity to revolutionize healthcare Ajay Kumar Vij Co-Founder & CEO \"We believe that our deep healthcare industry knowledge, experience, and relationships are valuable to entrepreneurs as they pursue growth in an ever-changing and highly competitive market.\" Sameer Wagle Managing Director \"We are steadfast & true partners to entrepreneurs in their challenging & exciting journey of executing their ideas & realizing their dreams.\" Shailendra Tandon Operating Partner & CFO \"Our long & deep experience of building & scaling up businesses enables us to help our Portfolio companies & Promoters to better navigate their growth journey.\" PORTFOLIO The greatest testimonials to our work are the success stories of our portfolio companies Sabka Dentist India’s largest dental care clinic chain focussed on providing high quality affordable dental treatment for the growing middle class. VIEW CASE STUDY Forus Health Forus Health Pvt. Ltd. is a technology-led innovation company focused on preventive ophthalmic care. Forus has seen widespread traction across the global and domestic ophthalmic community, with device installations in 36+ countries across the globe. Ben Franklin A pan India chain of Optical Retail centers with a network of more than 400+ centers. The company has a highly differentiated business model wherein it partners with stand-alone ophthalmologists / Hospitals / Corporate chains to manage the Optical component of the Ophthalmology practice. Healthspring Healthspring is a chain of Primary healthcare clinics providing protocol-driven, transparent quality healthcare in a world-class environment. The clinics serve as a convenient one-stop-shop for patients with pharmacy, diagnostics, physiotherapy, and routine minor procedures all under one roof. — REACH OUT TO US We would love to hear from you. PITCH TO US -> write to us",
+      "content_length": 4407,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 119492,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio-sitemap.xml",
+      "final_url": "https://asianhealthcarefund.com/portfolio-sitemap.xml",
+      "title": "",
+      "content": "https://asianhealthcarefund.com/portfolio/ 2020-10-17T05:09:49+00:00 https://asianhealthcarefund.com/portfolio/sabka-dentist/ 2020-10-16T07:54:17+00:00 https://asianhealthcarefund.com/wp-content/uploads/2020/10/Sabka.svg https://asianhealthcarefund.com/portfolio/ben-franklin/ 2020-10-16T08:43:35+00:00 https://asianhealthcarefund.com/wp-content/uploads/2020/10/franklin-1.jpg https://asianhealthcarefund.com/portfolio/forus-health/ 2020-10-17T05:09:37+00:00 https://asianhealthcarefund.com/wp-content/uploads/2020/10/forus.jpg https://asianhealthcarefund.com/portfolio/healthspring/ https://asianhealthcarefund.com/wp-content/uploads/2020/10/healthspring.jpg",
+      "content_length": 659,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio-sitemap.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 1792,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio/healthspring/",
+      "final_url": "https://asianhealthcarefund.com/portfolio/healthspring/",
+      "title": "HEALTHSPRING (EXITED) - Asian HealthCare Fund",
+      "content": "HEALTHSPRING (EXITED) Healthspring aims to set up new standards of healthcare delivery at the pre-hospital space, based on the companies founding principles of excellence in clinical care, being sensitive to the patient’s needs, time, convenience, and dependability, and to provide service 24 hours across 365 days. VISIT THE WEBSITE 24 + CLINICS IN MUMBAI AND PUNE 200+ CORPORATE CLIENTS 100+ DOCTORS 600k+ HAPPY CUSTOMERS Healthspring is a chain of Primary healthcare clinics providing protocol-driven, transparent quality primary healthcare in a world-class environment. The clinics serve as a convenient one-stop for patients with pharmacy, diagnostics, physiotherapy and routine minor procedures all under one roof. Key Differentiator Experienced medical team - 100 Full time experienced Doctors with 100+ support team which includes Dentists, Dieticians and Physiotherapists is the mix of the team which is seasoned to act on any kind of emergency. Homecare and walk-ins – Walk-into any of our centers to experience our care first-hand. Call us to consult with a doctor, schedule a health check, order a set of blood tests or X-rays with a prescription. You can even call us for home delivery of medicines or ask for a doctor to come home for a consultation. Membership plans – Annual and affordable Membership plans for customers offering with a vast variety of medical services and home care. WANT TO KNOW MORE? Want us to get back to you? Submit Leave this field empty if you're human:",
+      "content_length": 1494,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio/healthspring/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 48765,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/contact-us",
+      "final_url": "https://asianhealthcarefund.com/contact-us/",
+      "title": "Contact Us - Asian HealthCare Fund",
+      "content": "Contact Us Get in touch with us ASIA PACIFIC HEALTHCARE ADVISORS LLP Building No. 3, Factory Road, Near Safdarjung Hospital, New Delhi – 110029 011 4007 2559 info@asianhealthcarefund.com Do you want to raise funds? PITCH TO US Want us to get back to you? write to us",
+      "content_length": 266,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/contact-us/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 43050,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/about-us",
+      "final_url": "https://asianhealthcarefund.com/about-us/",
+      "title": "Partnering with exceptional people to ensure a brighter tomorrow for all - Asian HealthCare Fund",
+      "content": "About Us Partnering with exceptional people to ensure a brighter tomorrow for all Asian Healthcare Fund (AHF) is a premier Private Equity platform in the healthcare and related sectors, with a track record of successfully backing across two Funds, innovators & entrepreneurs with the potential to change the healthcare landscape. AHF has the track record of two Private Equity Funds with the full life cycle completed for Fund I while Fund II has demonstrated good traction since inception. Our philosophy Most Indian Healthcare businesses, other than Pharmaceutical companies and hospitals in big metro cities, are in early stages of growth and face significant challenges in their growth journey. It is, therefore, important to engage with the Founders and their business teams in both Strategic & Operational areas to help them address these challenges Given AHF’s extensive operating experience, combined with the team’s deep understanding of the Healthcare domain , we believe we are well placed to invest and create value in this space by partnering and supporting high quality entrepreneurial teams with innovative ideas, products & business models which can revolutionise the Healthcare industry. Our promise to entrepreneurs is to be a strategic partner dedicated to helping them grow their business by leveraging our years of experience and industry knowledge and provide them strategic inputs, operational expertise and access to our network of relationships. Thus, we partner with emerging businesses to push them on the path of regional and global leadership. MEET OUR TEAM Asian Healthcare Fund Team Mr Ajay Kumar Vij Co-Founder & CEO Ajay is a healthcare industry leader and an entrepreneur with global exposure of building, operating and acquiring businesses. Formerly, Ajay was the CEO of Dabur Pharma Ltd (DPL), a publicly listed and fully integrated global pharmaceutical company. He successfully led the company to become one of the world’s largest specialty oncology groups that operated in 40 countries including USA, Europe, Latin America, and the Asia Pacific region. His 15 year tenure at DPL included the key role in DPL’s landmark alliance in the US with global pharmaceutical giant Abbott and eventually led the sale of the DPL to Fresenius Kabi, a German healthcare conglomerate, in 2008 in a deal valued at approx USD 360 million. Ajay has wide experience in identifying promising business opportunities, developing growth strategy, structuring global expansion and alliances. Ajay serves as Non-Executive Director in Dabur Research Foundation, Althea Lifesciences Limited and Talbros Automotive Components Ltd He holds a MBA and Bachelor degree in Science from Punjab University, Chandigarh, India. Member Young President’s Association Meet our other team members Mr. Sameer Wagle Managing Director Sameer joined the Fund from Nomura Securities where he headed the India team for their Private Equity division. He has an overall 26 years of investing and operating experience including over 23 years in the Private Equity / Venture Capital space across leading Indian and International Investment platforms like Nomura, IL&FS, Vertex Management and GVFL. During his PE career, Sameer has invested in and worked closely with a number of companies & entrepreneurs in the Healthcare, Consumer services and Technology sectors in India and South East Asia. Prior to his VC experience, Sameer had operational assignments at two Indian engineering companies viz – Crompton Greaves and DGP Windsor. Sameer is an Electrical Engineer from the University of Pune, an MBA from SP Jain Institute of Management and Research, and a Chartered Financial Analyst (CFA) from the CFA Institute, US. Sameer is closely associated with and is on the Investment Committee of Aavishkaar, India’s first Social Venture Capital firm. He is also involved with Takshashila an Independent networked think tank on India’s strategic affairs. Shailendra Tandon Operating Partner and CFO Shailendra Tandon was formerly the CFO of Dabur Pharma Limited. His experience of over four decades is a rich blend of Business Strategy & Operations, M&A, Corporate Finance and HR in multinationals (ICI, Bausch & Lomb and Carrier Aircon) as well as large Indian companies (Indo Rama and Escorts) at the leadership level. He has served as a member of Boards, member of Management Committees, member of Audit Committees, shared responsibility for delivering bottom lines in various businesses and has mentored business leadership teams. He has a proven track record of successful corporate transactions, which includes sale of Fertilizer and Fibers business of ICI in 1994, restructuring of Bausch & Lomb India to segregate Ray ban business from the core business in 2000, demerger of the textile business of Indo Rama into a separate company in 2003, sale of Escorts Heart Hospital in 2005 to the Fortis group and sale of Dabur Pharma Limited in 2008 to a European healthcare company, Fresenius Kabi Plc.",
+      "content_length": 4988,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/about-us/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 65851,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio/forus-health/",
+      "final_url": "https://asianhealthcarefund.com/portfolio/forus-health/",
+      "title": "FORUS HEALTH - Asian HealthCare Fund",
+      "content": "FORUS HEALTH Forus Health is an established ophthalmic devices player and market leader in ocular and fundus imaging with over 2600 installations worldwide. They are a mission-driven company committed to ending preventable blindness by making eye screening & monitoring affordable and accessible to all: “Democratizing Eyecare”. VISIT THE WEBSITE 3 Million + PEOPLE SCREENED 36+ COUNTRIES 750,000+ REFRACTIONS PERFORMED 2600 + INSTALLATIONS Forus runs one of the largest Tele-Ophthalmology Project in the world with 116 centers and real-time dashboard to monitor statistical data across 13 districts in AP Key Differentiator Forus Health is moving towards addressing a much larger healthcare market with its services business at the forefront of action with non-invasive and cost-effective diagnostic delivery Forus is developing its own AI solutions and collaborating with leading AI firms like Google & Microsoft to roll out AI integrated solutions in the market Successfully running World’s largest Tele-Ophthalmology Project in state of Andhra Pradesh with over 1.5 Mn people screened WANT TO KNOW MORE? Awards and Recognitions Samsung Innovation Quotient 2015 Tech Global good Laureate 2017 Lockheed Martin Corporation Award 2011 New Product Innovation Award in Opthalmoscopic screening devices 2014 Want us to get back to you? Submit Leave this field empty if you're human:",
+      "content_length": 1379,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio/forus-health/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 88798,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/about",
+      "final_url": "https://asianhealthcarefund.com/about-us/",
+      "title": "Partnering with exceptional people to ensure a brighter tomorrow for all - Asian HealthCare Fund",
+      "content": "About Us Partnering with exceptional people to ensure a brighter tomorrow for all Asian Healthcare Fund (AHF) is a premier Private Equity platform in the healthcare and related sectors, with a track record of successfully backing across two Funds, innovators & entrepreneurs with the potential to change the healthcare landscape. AHF has the track record of two Private Equity Funds with the full life cycle completed for Fund I while Fund II has demonstrated good traction since inception. Our philosophy Most Indian Healthcare businesses, other than Pharmaceutical companies and hospitals in big metro cities, are in early stages of growth and face significant challenges in their growth journey. It is, therefore, important to engage with the Founders and their business teams in both Strategic & Operational areas to help them address these challenges Given AHF’s extensive operating experience, combined with the team’s deep understanding of the Healthcare domain , we believe we are well placed to invest and create value in this space by partnering and supporting high quality entrepreneurial teams with innovative ideas, products & business models which can revolutionise the Healthcare industry. Our promise to entrepreneurs is to be a strategic partner dedicated to helping them grow their business by leveraging our years of experience and industry knowledge and provide them strategic inputs, operational expertise and access to our network of relationships. Thus, we partner with emerging businesses to push them on the path of regional and global leadership. MEET OUR TEAM Asian Healthcare Fund Team Mr Ajay Kumar Vij Co-Founder & CEO Ajay is a healthcare industry leader and an entrepreneur with global exposure of building, operating and acquiring businesses. Formerly, Ajay was the CEO of Dabur Pharma Ltd (DPL), a publicly listed and fully integrated global pharmaceutical company. He successfully led the company to become one of the world’s largest specialty oncology groups that operated in 40 countries including USA, Europe, Latin America, and the Asia Pacific region. His 15 year tenure at DPL included the key role in DPL’s landmark alliance in the US with global pharmaceutical giant Abbott and eventually led the sale of the DPL to Fresenius Kabi, a German healthcare conglomerate, in 2008 in a deal valued at approx USD 360 million. Ajay has wide experience in identifying promising business opportunities, developing growth strategy, structuring global expansion and alliances. Ajay serves as Non-Executive Director in Dabur Research Foundation, Althea Lifesciences Limited and Talbros Automotive Components Ltd He holds a MBA and Bachelor degree in Science from Punjab University, Chandigarh, India. Member Young President’s Association Meet our other team members Mr. Sameer Wagle Managing Director Sameer joined the Fund from Nomura Securities where he headed the India team for their Private Equity division. He has an overall 26 years of investing and operating experience including over 23 years in the Private Equity / Venture Capital space across leading Indian and International Investment platforms like Nomura, IL&FS, Vertex Management and GVFL. During his PE career, Sameer has invested in and worked closely with a number of companies & entrepreneurs in the Healthcare, Consumer services and Technology sectors in India and South East Asia. Prior to his VC experience, Sameer had operational assignments at two Indian engineering companies viz – Crompton Greaves and DGP Windsor. Sameer is an Electrical Engineer from the University of Pune, an MBA from SP Jain Institute of Management and Research, and a Chartered Financial Analyst (CFA) from the CFA Institute, US. Sameer is closely associated with and is on the Investment Committee of Aavishkaar, India’s first Social Venture Capital firm. He is also involved with Takshashila an Independent networked think tank on India’s strategic affairs. Shailendra Tandon Operating Partner and CFO Shailendra Tandon was formerly the CFO of Dabur Pharma Limited. His experience of over four decades is a rich blend of Business Strategy & Operations, M&A, Corporate Finance and HR in multinationals (ICI, Bausch & Lomb and Carrier Aircon) as well as large Indian companies (Indo Rama and Escorts) at the leadership level. He has served as a member of Boards, member of Management Committees, member of Audit Committees, shared responsibility for delivering bottom lines in various businesses and has mentored business leadership teams. He has a proven track record of successful corporate transactions, which includes sale of Fertilizer and Fibers business of ICI in 1994, restructuring of Bausch & Lomb India to segregate Ray ban business from the core business in 2000, demerger of the textile business of Indo Rama into a separate company in 2003, sale of Escorts Heart Hospital in 2005 to the Fortis group and sale of Dabur Pharma Limited in 2008 to a European healthcare company, Fresenius Kabi Plc.",
+      "content_length": 4988,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/about-us/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 65851,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio",
+      "final_url": "https://asianhealthcarefund.com/portfolio/",
+      "title": "Portfolio Archive - Asian HealthCare Fund",
+      "content": "Healthspring aims to set up new standards of healthcare delivery at the pre-hospital space, based on the companies founding principles of excellence in clinical care, being sensitive to the patient’s needs, time, convenience, and dependability, and to provide service 24 hours across 365 days. Providing access to world-class affordable Optical retail products to customers in tier 2 & tier 3 India through a pan India chain of over 400 Optical Retail centers. The company follows a unique business model of co-locating with stand-alone ophthalmologist clinics / Eye Hospitals / Corporate chains Forus Health is an established ophthalmic devices player and market leader in ocular and fundus imaging with over 2600 installations worldwide. They are a mission-driven company committed to ending preventable blindness by making eye screening & monitoring affordable and accessible to all: “Democratizing Eyecare”. Providing high quality affordable dental services to the underserved mass market in a transparent & standardized manner. India’s largest dental care clinic chain currently operating close to 100 clinics across India using the latest technology and protocols.",
+      "content_length": 1170,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 43138,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio/ben-franklin/",
+      "final_url": "https://asianhealthcarefund.com/portfolio/ben-franklin/",
+      "title": "BEN FRANKLIN - Asian HealthCare Fund",
+      "content": "BEN FRANKLIN Providing access to world-class affordable Optical retail products to customers in tier 2 & tier 3 India through a pan India chain of over 400 Optical Retail centers. The company follows a unique business model of co-locating with stand-alone ophthalmologist clinics / Eye Hospitals / Corporate chains VISIT THE WEBSITE 5 Million + PATIENTS SERVED 400 + LOCATIONS 24+ STATES Ben Franklin is a first of its kind optical retail chain with a unique and differentiated business model of being co-located with Ophthalmologists on a revenue share basis Key Differentiator Robust technology & relationship management capabilities helping in strong doctor relationships and high retention. Strong supply chain capabilities including sourcing, merchandising & private labels. One of the largest chains of its kind today with over 400 stores across 226 cities and a strong Tier II city presence. WANT TO KNOW MORE? Want us to get back to you? Submit Leave this field empty if you're human:",
+      "content_length": 992,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio/ben-franklin/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 48764,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/portfolio/sabka-dentist/",
+      "final_url": "https://asianhealthcarefund.com/portfolio/sabka-dentist/",
+      "title": "SABKA DENTIST - Asian HealthCare Fund",
+      "content": "SABKA DENTIST Providing high quality affordable dental services to the underserved mass market in a transparent & standardized manner. India’s largest dental care clinic chain currently operating close to 100 clinics across India using the latest technology and protocols. VISIT THE WEBSITE 1 Million + PATIENTS TREATED 500+ DOCTORS and SUPPORT STAFF Rapidly Growing HEALTHCARE NETWORK Providing high quality affordable dental services to the underserved mass market in a transparent & standardized manner. Key Differentiator India's largest dental care clinic chain currently operating close to 500+ clinics across India using the latest technology and protocols. Company is redefining dental space by delivering best in class, highly affordable cost-effective treatment procedures with transparency in prices thereby addressing one of the biggest pain points for the consumer. Sabka dentist has one of India’s Fastest growing Franchisee network. WANT TO KNOW MORE? Want us to get back to you? Submit Leave this field empty if you're human:",
+      "content_length": 1041,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/portfolio/sabka-dentist/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 48565,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/contact",
+      "final_url": "https://asianhealthcarefund.com/contact-us/",
+      "title": "Contact Us - Asian HealthCare Fund",
+      "content": "Contact Us Get in touch with us ASIA PACIFIC HEALTHCARE ADVISORS LLP Building No. 3, Factory Road, Near Safdarjung Hospital, New Delhi – 110029 011 4007 2559 info@asianhealthcarefund.com Do you want to raise funds? PITCH TO US Want us to get back to you? write to us",
+      "content_length": 266,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/contact-us/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 43050,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/about-us/",
+      "final_url": "https://asianhealthcarefund.com/about-us/",
+      "title": "Partnering with exceptional people to ensure a brighter tomorrow for all - Asian HealthCare Fund",
+      "content": "About Us Partnering with exceptional people to ensure a brighter tomorrow for all Asian Healthcare Fund (AHF) is a premier Private Equity platform in the healthcare and related sectors, with a track record of successfully backing across two Funds, innovators & entrepreneurs with the potential to change the healthcare landscape. AHF has the track record of two Private Equity Funds with the full life cycle completed for Fund I while Fund II has demonstrated good traction since inception. Our philosophy Most Indian Healthcare businesses, other than Pharmaceutical companies and hospitals in big metro cities, are in early stages of growth and face significant challenges in their growth journey. It is, therefore, important to engage with the Founders and their business teams in both Strategic & Operational areas to help them address these challenges Given AHF’s extensive operating experience, combined with the team’s deep understanding of the Healthcare domain , we believe we are well placed to invest and create value in this space by partnering and supporting high quality entrepreneurial teams with innovative ideas, products & business models which can revolutionise the Healthcare industry. Our promise to entrepreneurs is to be a strategic partner dedicated to helping them grow their business by leveraging our years of experience and industry knowledge and provide them strategic inputs, operational expertise and access to our network of relationships. Thus, we partner with emerging businesses to push them on the path of regional and global leadership. MEET OUR TEAM Asian Healthcare Fund Team Mr Ajay Kumar Vij Co-Founder & CEO Ajay is a healthcare industry leader and an entrepreneur with global exposure of building, operating and acquiring businesses. Formerly, Ajay was the CEO of Dabur Pharma Ltd (DPL), a publicly listed and fully integrated global pharmaceutical company. He successfully led the company to become one of the world’s largest specialty oncology groups that operated in 40 countries including USA, Europe, Latin America, and the Asia Pacific region. His 15 year tenure at DPL included the key role in DPL’s landmark alliance in the US with global pharmaceutical giant Abbott and eventually led the sale of the DPL to Fresenius Kabi, a German healthcare conglomerate, in 2008 in a deal valued at approx USD 360 million. Ajay has wide experience in identifying promising business opportunities, developing growth strategy, structuring global expansion and alliances. Ajay serves as Non-Executive Director in Dabur Research Foundation, Althea Lifesciences Limited and Talbros Automotive Components Ltd He holds a MBA and Bachelor degree in Science from Punjab University, Chandigarh, India. Member Young President’s Association Meet our other team members Mr. Sameer Wagle Managing Director Sameer joined the Fund from Nomura Securities where he headed the India team for their Private Equity division. He has an overall 26 years of investing and operating experience including over 23 years in the Private Equity / Venture Capital space across leading Indian and International Investment platforms like Nomura, IL&FS, Vertex Management and GVFL. During his PE career, Sameer has invested in and worked closely with a number of companies & entrepreneurs in the Healthcare, Consumer services and Technology sectors in India and South East Asia. Prior to his VC experience, Sameer had operational assignments at two Indian engineering companies viz – Crompton Greaves and DGP Windsor. Sameer is an Electrical Engineer from the University of Pune, an MBA from SP Jain Institute of Management and Research, and a Chartered Financial Analyst (CFA) from the CFA Institute, US. Sameer is closely associated with and is on the Investment Committee of Aavishkaar, India’s first Social Venture Capital firm. He is also involved with Takshashila an Independent networked think tank on India’s strategic affairs. Shailendra Tandon Operating Partner and CFO Shailendra Tandon was formerly the CFO of Dabur Pharma Limited. His experience of over four decades is a rich blend of Business Strategy & Operations, M&A, Corporate Finance and HR in multinationals (ICI, Bausch & Lomb and Carrier Aircon) as well as large Indian companies (Indo Rama and Escorts) at the leadership level. He has served as a member of Boards, member of Management Committees, member of Audit Committees, shared responsibility for delivering bottom lines in various businesses and has mentored business leadership teams. He has a proven track record of successful corporate transactions, which includes sale of Fertilizer and Fibers business of ICI in 1994, restructuring of Bausch & Lomb India to segregate Ray ban business from the core business in 2000, demerger of the textile business of Indo Rama into a separate company in 2003, sale of Escorts Heart Hospital in 2005 to the Fortis group and sale of Dabur Pharma Limited in 2008 to a European healthcare company, Fresenius Kabi Plc.",
+      "content_length": 4988,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/about-us/",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 65851,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://asianhealthcarefund.com/author-sitemap.xml",
+      "final_url": "https://asianhealthcarefund.com/author-sitemap.xml",
+      "title": "",
+      "content": "https://asianhealthcarefund.com/author/rsladmin/ 2020-10-31T14:47:13+00:00",
+      "content_length": 74,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://asianhealthcarefund.com/author-sitemap.xml",
+        "content_type": "text/xml; charset=utf-8",
+        "encoding": "UTF-8",
+        "truncated": false,
+        "bytes_read": 749,
+        "error": null
+      }
+    }
+  ],
+  "meta": {
+    "generated_at_unix": 1766559670,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

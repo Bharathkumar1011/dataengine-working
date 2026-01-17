@@ -1,0 +1,6 @@
+{
+  "chunks": 293,
+  "dim": 384,
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "scraped_dir": "cleaned_scraped_data"
+}

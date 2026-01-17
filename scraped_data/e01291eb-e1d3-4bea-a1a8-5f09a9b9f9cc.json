@@ -1,0 +1,293 @@
+{
+  "uuid": "e01291eb-e1d3-4bea-a1a8-5f09a9b9f9cc",
+  "name": "Riverwalk Holdings Trust",
+  "discovered_urls": {
+    "canonical_website": "https://riverwalkholdings.com/",
+    "canonical_linkedin": "https://sg.linkedin.com/company/riverwalk-holdings",
+    "internal_urls": [
+      "https://riverwalkholdings.com/investments",
+      "https://riverwalkholdings.com/funds",
+      "https://riverwalkholdings.com/approach",
+      "https://riverwalkholdings.com/fund",
+      "https://riverwalkholdings.com/about",
+      "https://riverwalkholdings.com/insights",
+      "https://riverwalkholdings.com/how-we-invest",
+      "https://riverwalkholdings.com/our-team",
+      "https://riverwalkholdings.com/platform",
+      "https://riverwalkholdings.com/contact",
+      "https://riverwalkholdings.com/about-us",
+      "https://riverwalkholdings.com/people"
+    ],
+    "social_urls": [
+      "https://sg.linkedin.com/company/riverwalk-holdings"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [
+    {
+      "source_type": "official_website",
+      "url": "https://riverwalkholdings.com/",
+      "final_url": "https://riverwalkholdings.com/",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/investments",
+      "final_url": "https://riverwalkholdings.com/investments",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/investments",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/funds",
+      "final_url": "https://riverwalkholdings.com/funds",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/funds",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/approach",
+      "final_url": "https://riverwalkholdings.com/approach",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/approach",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/fund",
+      "final_url": "https://riverwalkholdings.com/fund",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/fund",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/about",
+      "final_url": "https://riverwalkholdings.com/about",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/about",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/insights",
+      "final_url": "https://riverwalkholdings.com/insights",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/insights",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/how-we-invest",
+      "final_url": "https://riverwalkholdings.com/how-we-invest",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/how-we-invest",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/our-team",
+      "final_url": "https://riverwalkholdings.com/our-team",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/our-team",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/platform",
+      "final_url": "https://riverwalkholdings.com/platform",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/platform",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/contact",
+      "final_url": "https://riverwalkholdings.com/contact",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/contact",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/about-us",
+      "final_url": "https://riverwalkholdings.com/about-us",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/about-us",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://riverwalkholdings.com/people",
+      "final_url": "https://riverwalkholdings.com/people",
+      "title": "Riverwalk Holdings",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://riverwalkholdings.com/people",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 585,
+        "error": null
+      }
+    }
+  ],
+  "meta": {
+    "generated_at_unix": 1766559892,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

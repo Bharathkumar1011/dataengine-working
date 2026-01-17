@@ -1,0 +1,32 @@
+{
+  "uuid": "e01291eb-e1d3-4bea-a1a8-5f09a9b9f9cc",
+  "name": "Riverwalk Holdings Trust",
+  "discovered_urls": {
+    "canonical_website": "https://riverwalkholdings.com/",
+    "canonical_linkedin": "https://sg.linkedin.com/company/riverwalk-holdings",
+    "internal_urls": [
+      "https://riverwalkholdings.com/investments",
+      "https://riverwalkholdings.com/funds",
+      "https://riverwalkholdings.com/approach",
+      "https://riverwalkholdings.com/fund",
+      "https://riverwalkholdings.com/about",
+      "https://riverwalkholdings.com/insights",
+      "https://riverwalkholdings.com/how-we-invest",
+      "https://riverwalkholdings.com/our-team",
+      "https://riverwalkholdings.com/platform",
+      "https://riverwalkholdings.com/contact",
+      "https://riverwalkholdings.com/about-us",
+      "https://riverwalkholdings.com/people"
+    ],
+    "social_urls": [
+      "https://sg.linkedin.com/company/riverwalk-holdings"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [],
+  "meta": {
+    "generated_at_unix": 1766559892,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

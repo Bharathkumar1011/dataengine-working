@@ -1,0 +1,40 @@
+{
+  "uuid": "229e701b-71b9-4035-84b9-67981fe6299b",
+  "name": "Edelweiss Alternative Investment Opportunities Trust",
+  "discovered_urls": {
+    "canonical_website": "https://www.eaaa.in/",
+    "canonical_linkedin": "https://www.linkedin.com/company/edelweissfin",
+    "internal_urls": [],
+    "social_urls": [
+      "https://www.linkedin.com/company/edelweissfin"
+    ],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [
+    {
+      "source_type": "official_website",
+      "url": "https://www.eaaa.in/",
+      "final_url": "",
+      "title": "",
+      "content": "",
+      "content_length": 0,
+      "fetched_ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.eaaa.in/",
+      "debug_meta": {
+        "attempts": 3,
+        "status": 403,
+        "final_url": "https://www.eaaa.in/",
+        "content_type": "text/html",
+        "encoding": "ISO-8859-1",
+        "truncated": false,
+        "bytes_read": 0,
+        "error": "403 Client Error: Forbidden for url: https://www.eaaa.in/"
+      }
+    }
+  ],
+  "meta": {
+    "generated_at_unix": 1766559862,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}

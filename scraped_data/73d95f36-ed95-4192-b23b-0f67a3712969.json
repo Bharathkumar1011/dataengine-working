@@ -1,0 +1,291 @@
+{
+  "uuid": "73d95f36-ed95-4192-b23b-0f67a3712969",
+  "name": "AGRI-SURE - AGRI FUND FOR START UPS AND RURAL ENTERPRISES",
+  "discovered_urls": {
+    "canonical_website": "https://www.nabard.org/agrisure.aspx",
+    "canonical_linkedin": "",
+    "internal_urls": [
+      "https://www.nabard.org/funds",
+      "https://www.nabard.org/investments",
+      "https://www.nabard.org/our-team",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1583",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=535",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1567",
+      "https://www.nabard.org/contact-us",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1584",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1582",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=546",
+      "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=533",
+      "https://www.nabard.org/contact.aspx?id=6&cid=18"
+    ],
+    "social_urls": [],
+    "news_urls": [],
+    "thirdparty_urls": []
+  },
+  "scraped_pages": [
+    {
+      "source_type": "official_website",
+      "url": "https://www.nabard.org/agrisure.aspx",
+      "final_url": "https://www.nabard.org/agrisure.aspx",
+      "title": "NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down AgriSURE Background Hon’ble Finance Minister, in the Budget Speech 2022-23, announced that, “A Fund with blended capital, raised under the co-investment model, will be facilitated through NABARD. This is to finance start-ups for agriculture & rural enterprise, relevant for farm produce value chain. The activities for these start-ups will include, inter alia, support for FPOs, machinery for farmers on rental basis at farm level, and technology including IT-based support.” In this background, a Fund, viz., “AgriSURE – Agri Fund for Start Ups & Rural Enterprises”, to support innovative, technology driven, high-risk, high-impact activities in agriculture and allied areas is set up. GoI and NABARD are sponsoring agencies for the Fund. The Fund intends to invest in Sector Specific AIFs, Sector Agnostic AIFs, Debt AIFs and Direct Equity Investment in start-ups. The total corpus of the Fund is ₹750 crore. Of this, ₹250 crore each is contributed by the Government of India and NABARD respectively and ₹250 crore is to be mobilised from other institutions including private investors. The Fund is registered as a Category-II Alternative Investment Fund with SEBI. NABVENTURES Ltd., a wholly owned subsidiary of NABARD is the Investment Manager to the Fund. Objectives of Agri SURE Fund: The objectives of the AgriSURE Fund include, but not be limited to, providing funding support for the following. To create an investment-friendly climate for start-ups related to agriculture and allied activities and increase their investment absorption capacities. To accelerate the growth of start-ups in the agri ecosystem. Increase and sustain capital commitments to sector specific AIFs in order to enable them to provide equity support to Agri & Agri-tech start-ups engaged in serving farmers and FPOs/FPCs/Primary Cooperative Societies. Increase average size and number of investments by Alternative Investment Funds in Agri & Agri-tech start-ups. To encourage young entrepreneurs with innovative, technology-driven ideas and willingness to take high-risk, while engaging in high-impact activities in agriculture and Agri-tech. To provide liquidity to existing Agri & Agri-tech start-ups that are unable to upscale their business due to dearth of access to various kinds of financing like equity, debt instruments, etc. To give a boost to opportunities available for efficient and more profitable forward and backward linkage systems in the rural space that help make the farm produce value chain system stronger, robust and more systematic by encouraging start-ups operating in these activities and bring in new entrepreneurs into this field of agri-business. To enlist more players in the farm related ecosystem for enabling FPOs/FPCs/ Primary Cooperative Societies to access latest automated farm processes and machinery through Agri tech Start-ups. To create additional employment opportunities for the technically qualified rural and urban youth to look up to agriculture as a business opportunity. To retain the existing rural youth in agriculture and encourage the younger generation to take to agriculture by providing newer technologies, techniques and equipments at their doorsteps from time to time. By encouraging the urban youth to establish new Start-ups in the rural agricultural ecosystem to have a win-win situation for both young farmers and the urban entrepreneurs by working in their respective domains to benefit each other. To attract more investment in the agri and rural start-up ecosystem by making contribution to various Alternative Investment Funds. Target Beneficiaries from Fund The Fund envisages to support about 85 Start-ups by the end of the Fund life with variable ticket size of upto ₹25 crore under the two schemes of the Fund. The target beneficiaries will include Start-ups working in agriculture and rural development sector and will include, but not limited to, Agritech, Food Processing, Animal Husbandry, Fisheries, Supply Chain Management, Farm Mechanisation, Biotechnology, Waste Management, Renewable energy, Agri Value Chain including Primary Cooperative Societies development, Support for FPOs, Technology support at Farm level and Climate change. The ticket size and number of investments may undergo variations, depending on investment absorption capacity of the entrepreneurs/ enterprises and market conditions within the ecosystem and the like. Contact Information NABVENTURES Ltd. C-24, ‘G’ Block Bandra-Kurla Complex, Bandra (East) Mumbai – 400 051 E-mail Address: agrisure@nabard.org Website: www.nabventures.in Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 5319,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/agrisure.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 67584,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/funds",
+      "final_url": "https://www.nabard.org/pagenotfound.aspx",
+      "title": "NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down 404 : Page Not Found The page you are looking for cannot be found. You may have followed a bad link or incorrectly typed the URL. Use the search bar at the top to find what your looking for. Go to Home >> Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 959,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/pagenotfound.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 52287,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/investments",
+      "final_url": "https://www.nabard.org/pagenotfound.aspx",
+      "title": "NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down 404 : Page Not Found The page you are looking for cannot be found. You may have followed a bad link or incorrectly typed the URL. Use the search bar at the top to find what your looking for. Go to Home >> Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 959,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/pagenotfound.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 52287,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/our-team",
+      "final_url": "https://www.nabard.org/pagenotfound.aspx",
+      "title": "NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down 404 : Page Not Found The page you are looking for cannot be found. You may have followed a bad link or incorrectly typed the URL. Use the search bar at the top to find what your looking for. Go to Home >> Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 959,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/pagenotfound.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 52287,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1583",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1583",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back NABARD envisages Rs. 26,816 crore credit flow for Tiruchi district in 2024-25 Tamil Nadu | February 2024 The Hindu: NABARD envisages Rs 26,816 crore credit flow for Tiruchi district in 2024-25 media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 1013,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1583",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 51914,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=535",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=535",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back President Murmu launches NABARD Programmes Odisha | May 2023 President Murmu: President of India Droupadi Murmu on her visit to Mayurbhanj district on 04th May 2023 took some time off her busy schedule to inaugurate one Tribal Development Project, one livelihood project on Mushroom cultivation and a Community Centre supported by NABARD at Pahadpur village in the august presence of Hon’ble Governor of Odisha. Chairman, NABARD and Chief General Manager, NABARD, Odisha Regional Office were also present on the occasion. President of India on the occasion congratulated NABARD on the efforts it is putting for holistic development of agriculture and rural development even in the remotest parts of the country. She urged Government officials, NABARD, Banks and NGOs and all other stakeholders to go an extra mile and work in a coordinated manner for bringing about overall development of rural areas. NABARD is a fully owned Government of India organization dedicated for agriculture and rural development in the country. The Tribal Development Project will touch the lives of 100 tribal families of Pahadpur village and another 400 families from the adjoining villages. The aim of the project is to increase the annual income of each family to Rs.1 lakh from one acre of land. Mango and Cashew plantation is proposed to be taken up in the project area.An amount of Rs.5.16 crore is being provided by NABARD as grant assistance for the implementation of the project. The livelihood project covers 90 SHG women from Pahadpur village. An amount of Rs.10.00 lakh has been sanctioned by NABARD for this activity. Under the project training and capacity building will be provided to the women for taking up mushroom cultivation. A Community Centre will also be set upat Pahadpur village supported by NABARD. The project is expected to play an important role as a training hall for social developmental programmes in the village. All the activities inaugurated by President of India will be uplifting the lives of the rural poor of Pahadpur village and help them in creating a sustainable future for them. media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 2921,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=535",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 53814,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1567",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1567",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back NABARD and ADB Collaborate for Climate Resilience in Indian Agriculture, Natural Resources, and Rural Development Sector Mumbai | December 2023 PV Magazine: Business Fortnight: NABARD and ADB Collaborate for Climate Resilience The Economic Times: Nabard and ADB Launch Climate Action Initiative I am renew: NABARD, ADB collaborate for climate resilience in agriculture, rural development media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 1208,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1567",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 52663,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/contact-us",
+      "final_url": "https://www.nabard.org/pagenotfound.aspx",
+      "title": "NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down 404 : Page Not Found The page you are looking for cannot be found. You may have followed a bad link or incorrectly typed the URL. Use the search bar at the top to find what your looking for. Go to Home >> Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 959,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/pagenotfound.aspx",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 52287,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1584",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1584",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back NABARD report puts Gujarat's credit potential at Rs 3.53 lakh cr for 2024-25 Gujarat | February 2024 The Week: media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 931,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1584",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 51848,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1582",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1582",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back NABARD pegs state’s credit potential at Rs 3,421 crore MEGHALAYA | February 2024 The Shillong Times: NABARD pegs state’s credit potential at Rs 3,421 crore. media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 977,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=1582",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 51831,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=546",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=546",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back UNDP India partners with NABARD to boost data-driven innovations in agriculture Delhi | September 2023 PTI - Nabard partners with UNDP India to boost data-driven innovations in agriculture The Economic Times - UNDP and NABARD sign MoU to co-create data-driven innovations in agriculture Business Standard - Nabard partners with UNDP India for data-driven innovations in agriculture The Hindu BusinessLine - Nabard signs MoU with UNDP to co-create data-driven innovations Agritimes - media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 1303,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=546",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 53738,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=533",
+      "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=533",
+      "title": "MEDIA ROOM - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down NABARD IN NEWS Go back Cabinet okays Inter-Ministerial Committee for strengthening co-ops Delhi | February 2023 Convergence of different govt schemes planned in a realistic framework On Wednesday, the Union Cabinet, chaired by Prime Minister Shri Narendra Modi approved strengthening the cooperative movement in the country and deepening its reach up to the grassroots. The idea of the Inter-Ministerial Committee (IMC) for convergence of different schemes was approved. A high level Inter-Ministerial Committee (IMC) under the chairmanship of Home & Cooperation Minister with Minister of Agriculture and Farmers Welfare; Minister for Fishery, Animal Husbandry and Dairying; Secretaries concerned; Chairman NABARD, NDDB and Chief Executive NFDB, as members has been constituted and empowered to take necessary steps. Committees at National, State and District levels have also been constituted to ensure focused and effective execution of the action plan. The Ministry of Cooperation has formulated a plan to establish viable PACS in each uncovered Panchayat, viable dairy cooperatives in each uncovered Panchayat-village and viable fishery cooperatives in each coastal Panchayat-village as well in areas having large water bodies. The Cabinet also decided to strengthen the existing PACS, dairies and fishery cooperatives through convergence of various schemes of the Ministry of Fisheries, Animal Husbandry & Dairying by leveraging the ‘whole-of-Government’ approach. The Inter-Ministerial Committee (IMC) would prove handy here. Initially, 2 lakh PACS/ Dairy/ Fishery cooperatives would be established in the next five years. The action plan for implementation of the project shall be prepared by NABARD, National Dairy Development Board (NDDB) and National Fishery Development Board (NFDB). PACS are already being modernized with the new Model byelaws which will enable them to undertake more than 25 business activities. The model byelaws have been circulated to all the States/ UTs on 5th January, 2023 for their adoption by PACS after making suitable changes as per respective State Cooperative Acts. A comprehensive database of PACS was developed in January, 2023 and a database of primary dairy/ fishery cooperative societies would be developed by the end of February. This exercise would provide a list of Panchayats and villages not served by PACS, dairy and fishery cooperative societies. The national cooperative database and the online central portal would be utilized for real time monitoring of the formation of new cooperative societies. PACS / dairy / fishery cooperative societies would be linked with their respective District and State level Federations. By leveraging the ‘whole-of-Government’ approach, these societies will be able to set up and modernize necessary infrastructure for diversifying their activities, like milk testing laboratories, bulk milk coolers, milk processing units, construction of biofloc ponds, fish kiosks, development of hatcheries, acquiring deep sea fishing vessels, etc. Primary Agricultural Credit Societies (PACS), around 98,995 in number and having a member base of 13 crore, constitute the lowest tier of the Short-Term Cooperative Credit (STCC) structure in the country, providing short-term and medium-term credit and other input services, like seed, fertilizer, pesticide distribution, etc. to member farmers. These are refinanced by NABARD through 352 District Central Cooperative Banks (DCCBs) and 34 State Cooperative Banks (StCBs). Primary dairy cooperative societies, around 1,99,182 in number and having around 1.5 crore members, are engaged in procurement of milk from the farmers, providing milk testing facilities, cattle feed sale, extension services, etc. to the members. Primary fishery cooperative societies, around 25,297 in number and having around 38 lakh members, cater to one of the most marginalized sections of the society, providing them marketing facilities, assisting in procuring fishing equipment, fish seed and feed, and also providing credit facilities to the members on a limited scale. However, there are still 1.6 lakh Panchayats without PACS and nearly 2 lakh Panchayats without any dairy cooperative society. In view of the important role played by these primary level cooperative societies in sustaining the rural economy of the country, there is a need to make concerted efforts to strengthen the cooperative movement in the country, further deepen its reach up to the grassroots and address their skewed distribution by establishing such societies to cover all panchayats/villages, as the case may be. This would provide the farmer members all over the country with requisite forward and backward linkages to market their produce, enhance their income, obtain credit facilities and other services at village level itself. Those primary cooperative societies which cannot be revived will be identified for winding up, and new primary cooperative societies would be established in their area of operation. Further, establishing new PACS/dairy/fishery cooperative societies would generate employment opportunities in rural areas, which would have multiplier effect for the rural economy. The plan would also enable farmers to realize better prices for their products, expand the size of their markets and weave them seamlessly into the supply chain. media room Events Press Releases Media Kit Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 6140,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/news-article.aspx?id=25&cid=552&NID=533",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 56976,
+        "error": null
+      }
+    },
+    {
+      "source_type": "official_internal",
+      "url": "https://www.nabard.org/contact.aspx?id=6&cid=18",
+      "final_url": "https://www.nabard.org/contact.aspx?id=6&cid=18",
+      "title": "OFFICE - NABARD - National Bank For Agriculture And Rural Development",
+      "content": "Scroll Down Head Office Give Us a Call (91) 022-26539895/96/99 Visit Us Plot C-24, G Block, Bandra Kurla complex, BKC Road, Bandra East, Mumbai, Maharashtra 400051 Write To Us Grievance / Enquiry / Feedback Office Timings Monday To Friday 9:00 hrs To 17:00 hrs (Closed on Public Holidays) Social Connect youtube facebook instagram twitter linkedin whatsapp We have offices spread across the country. Find out your nearest NABARD office. 1) Please click on the \"Office Type\" on the right 2) Choose the option from the Drop Down as the second Step Department Select Accounts Department Project Finance Department Central Vigilance Department Corporate Communications Department Corporate Planning Department Department of Economic Analysis & Research Department of Microfinance and Financial Inclusion Department of Information Technology Department of Premises Security and Procurement Department of Refinance Department of Subsidiaries and Strategic Investments (DSSI) Department of Supervision Farm Sector Development Department Finance Department Human Resources Management Department Inspection Department Institutional Development Department Law Department Rural MSME Department Rajbhasha Prabhag Risk Management Department Secretary's Department State Projects Department Strategic Planning and Product Innovation Department Department for Data Management Analytics and Business Intelligence Department Of Climate Action & Sustainability Cooperative Sector Development Department Chief Information Security Officer Department of Digital strategy & Innovation Government Schemes Department Required office locator Regional Offices DDMs/DDOs (District Offices) Sub-Office NABARD SUBSIDIARIES DDMs Cluster Offices Training Establishments Quick Links Citizen's Charter Other Related Links Public Notices Grievances / Enquiry / Feedback Right to Information Glossary Tenders Contact Us Financial Supervisory Interest Rates GOVT. Sponsored Scheme Financial Reports Publications Acts & Regulations Case Studies Warehouse Directory Investor Relations Debarred NGOs by NABARD Privacy Statement Clarifications Fraud Complaints Other NABARD Links Gender Policy of NABARD Department of Financial Services Internal Committee Sexual Harassment of Women at Workplace Act,2013 ESMS Document For Solar Rooftop Investment Program (Tranche 3) Follow Us National Bank For Agriculture And Rural Development Terms & Conditions Privacy Policy Disclaimer © NABARD. Site By Spenta Multimedia. Scroll Up",
+      "content_length": 2482,
+      "fetched_ok": true,
+      "error": null,
+      "debug_meta": {
+        "attempts": 1,
+        "status": 200,
+        "final_url": "https://www.nabard.org/contact.aspx?id=6&cid=18",
+        "content_type": "text/html; charset=utf-8",
+        "encoding": "utf-8",
+        "truncated": false,
+        "bytes_read": 69483,
+        "error": null
+      }
+    }
+  ],
+  "meta": {
+    "generated_at_unix": 1766559634,
+    "input_csv": "discover_sources_v2.csv"
+  }
+}
